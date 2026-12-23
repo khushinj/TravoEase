@@ -201,3 +201,8 @@ Based on these findings, TravoEase will focus on building a connected travel-pla
 The product will emphasize transparent information sources, user-controlled AI recommendations and offline access.
 
 These findings provide the research foundation for the next stages of product requirements, architecture and implementation.
+
+
+- The optional final feedback field did not provide enough substantive written responses to identify reliable qualitative themes.
+- Survey findings represent stated preferences from 57 respondents and should not be treated as representative of the entire travel market.
+- Competitor complaints are qualitative observations from public sources, not statistically representative findings.
